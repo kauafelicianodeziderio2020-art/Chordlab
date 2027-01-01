@@ -1,0 +1,12 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>ChordLab 2.0</title><link rel="stylesheet" href="style.css"></head><body>
+<header><h1>ChordLab</h1><p>Estúdio de teoria musical</p></header>
+<nav><button data-tab="id">Identificador</button><button data-tab="key">Tonalidade</button><button data-tab="field">Campo harmônico</button><button data-tab="tr">Transpositor</button></nav>
+<main>
+<section id="id"><h2>Identificar acorde</h2><p>Toque nas notas, começando pelo baixo.</p><div id="keys"></div>
+<label>Ou digite as notas<input id="notes" placeholder="E G C"></label><button id="clear">Limpar</button><div id="idOut" aria-live="polite"></div>
+<label>Instrumento<select id="inst"><option value="E B G D A E">Violão / guitarra</option><option value="A E C G">Ukulele</option></select></label><div class="scroll"><table id="neck"></table></div></section>
+<section id="key"><h2>Analisar tonalidade</h2><label>Progressão<input id="prog" placeholder="C Am F G"></label><div id="keyOut" aria-live="polite"></div></section>
+<section id="field"><h2>Campo harmônico</h2><label>Tônica<select id="tonic"></select></label><label>Escala<select id="scale"></select></label><label><input type="checkbox" id="sev"> Com sétimas</label><div class="scroll" id="fieldOut"></div></section>
+<section id="tr"><h2>Transpor</h2><label>Progressão<textarea id="text" rows="4" placeholder="C Am7 | F G7"></textarea></label><label>De<select id="from"></select></label><label>Para<select id="to"></select></label><pre id="trOut" aria-live="polite"></pre></section>
+</main><script type="module" src="app.js"></script></body></html>
